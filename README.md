@@ -31,6 +31,7 @@ A curated collection of **272+ resources** spanning the entire Minecraft ecosyst
 - [SkinMC](resources/player-customization/skinmc.md) - Modern skin viewer with free cape mod
 - [Laby.net](resources/player-customization/laby-net.md) - Profile search with LabyMod integration
 - [MCSkins](resources/player-customization/mcskins.md) - HD skin editor supporting x64/x128 resolutions
+- [MCSkinTools PFP Maker](resources/player-customization/mcskintools-pfp-maker.md) - Create a 2D or 3D profile avatar from a Minecraft skin PNG or Java username
 
 #### Skin Editors
 
