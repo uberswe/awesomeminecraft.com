@@ -266,6 +266,10 @@ A curated collection of **272+ resources** spanning the entire Minecraft ecosyst
 - [mcsrvstat.us](resources/hosting-infrastructure/mcsrvstat-us.md) - Quick ad-free server status checker
 - [Minetrack](resources/hosting-infrastructure/minetrack.md) - Real-time player tracking with historical graphs
 
+#### Hosting Providers
+
+- [PepeHost](resources/hosting-infrastructure/pepehost.md) - Managed hosting from €0.99/week, Ryzen 9 9950X in Warsaw, free 7-day test server
+
 ### Development & Technical Tools
 
 #### APIs & Libraries
